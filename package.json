@@ -1,0 +1,20 @@
+{
+  "name": "pypoi",
+  "version": "1.0.0",
+  "description": "System binary configuration tool",
+  "main": "index.js",
+  "bin": {
+    "pypoi": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "system",
+    "binary",
+    "util",
+    "config"
+  ],
+  "author": "SysDev",
+  "license": "ISC"
+}
